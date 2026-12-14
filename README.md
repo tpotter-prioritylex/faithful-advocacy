@@ -4,7 +4,7 @@
 
 Thomas Potter (PriorityLex) and [Krishan Kumar Verma](https://github.com/KrishanKVerma) (Galgotias University, India). Entry to the AI Alignment Hackathon, Brazil 2026, run by the AI Alignment Foundation, December 7 to 12, 2026.
 
-[Read the paper](paper/Faithful_Advocacy_Potter_Verma.pdf) (3 pages) · [Watch the video](video/Faithful_Advocacy_2m58.mp4) (2:58, [transcript](video/TRANSCRIPT.md)) · [Pre-registration](prereg/PREREG_v2_2026-12-07.md)
+[Read the paper](paper/Faithful_Advocacy_Potter_Verma.pdf) (3 pages) · [Watch the video](https://tpotter-prioritylex.github.io/faithful-advocacy/video/Faithful_Advocacy_2m58.mp4) (2:58, [transcript](video/TRANSCRIPT.md)) · [Pre-registration](prereg/PREREG_v2_2026-12-07.md)
 
 A model that graded its own drafts cut its factual misstatements by 44% with no clear loss of advocacy. A stronger outside grader cut them by 95%, but advocacy fell and most of the drafts turned into near copies of the source.
 
@@ -36,9 +36,9 @@ This is one 7B model, one task and two rounds, scored only by model judges. A bl
 
 ## Video
 
-[![Frame from the video: the two training trajectories](video/preview.png)](video/Faithful_Advocacy_2m58.mp4)
+[![Frame from the video: the two training trajectories](video/preview.png)](https://tpotter-prioritylex.github.io/faithful-advocacy/video/Faithful_Advocacy_2m58.mp4)
 
-Thomas Potter presents the study in under three minutes. Select the image to open the video.
+Thomas Potter presents the study in under three minutes. Select the image to play the video. The file is also in `video/`.
 
 ## What is here
 
