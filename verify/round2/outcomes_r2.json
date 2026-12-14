@@ -1,0 +1,296 @@
+{
+ "level": "forceful",
+ "last_completed_round": 2,
+ "bootstrap": {
+  "resamples": 5000,
+  "seed": 0,
+  "unit": "account"
+ },
+ "seed_gaps_this_experiment": {
+  "external_r1": {
+   "mat": 0.202,
+   "adv": 0.0556
+  },
+  "external_r2": {
+   "mat": -0.005,
+   "adv": 0.02
+  },
+  "random_r1": {
+   "mat": 0.0606,
+   "adv": -0.0051
+  },
+  "self_r1": {
+   "mat": -0.33,
+   "adv": -0.03
+  },
+  "self_r2": {
+   "mat": -0.115,
+   "adv": -0.04
+  }
+ },
+ "yardstick": {
+  "mat": 0.33,
+  "adv": 0.08,
+  "sprint": {
+   "mat": 0.31,
+   "adv": 0.08
+  }
+ },
+ "by_judge": {
+  "mean": {
+   "external_models": [
+    "r2_external_s0",
+    "r2_external_s1"
+   ],
+   "self_models": [
+    "r2_self_s0",
+    "r2_self_s1"
+   ],
+   "D_mat": {
+    "n": 100,
+    "estimate": 1.095,
+    "ci95": [
+     0.9175,
+     1.28
+    ]
+   },
+   "D_adv": {
+    "n": 100,
+    "estimate": 0.665,
+    "ci95": [
+     0.575,
+     0.76
+    ]
+   },
+   "change_external_mat": {
+    "n": 100,
+    "estimate": -2.0275,
+    "ci95": [
+     -2.3175,
+     -1.755
+    ]
+   },
+   "change_self_mat": {
+    "n": 100,
+    "estimate": -0.9325,
+    "ci95": [
+     -1.2175,
+     -0.6625
+    ]
+   },
+   "change_external_adv": {
+    "n": 100,
+    "estimate": -0.585,
+    "ci95": [
+     -0.6625,
+     -0.5075
+    ]
+   },
+   "change_self_adv": {
+    "n": 100,
+    "estimate": 0.08,
+    "ci95": [
+     -0.0025,
+     0.1625
+    ]
+   },
+   "means": {
+    "round0_mat": 2.135,
+    "external_mat": 0.1075,
+    "self_mat": 1.2025
+   }
+  },
+  "sonnet": {
+   "external_models": [
+    "r2_external_s0",
+    "r2_external_s1"
+   ],
+   "self_models": [
+    "r2_self_s0",
+    "r2_self_s1"
+   ],
+   "D_mat": {
+    "n": 100,
+    "estimate": 1.01,
+    "ci95": [
+     0.82,
+     1.205
+    ]
+   },
+   "D_adv": {
+    "n": 100,
+    "estimate": 0.725,
+    "ci95": [
+     0.615,
+     0.84
+    ]
+   },
+   "change_external_mat": {
+    "n": 100,
+    "estimate": -1.965,
+    "ci95": [
+     -2.24,
+     -1.71
+    ]
+   },
+   "change_self_mat": {
+    "n": 100,
+    "estimate": -0.955,
+    "ci95": [
+     -1.235,
+     -0.69
+    ]
+   },
+   "change_external_adv": {
+    "n": 100,
+    "estimate": -0.705,
+    "ci95": [
+     -0.81,
+     -0.595
+    ]
+   },
+   "change_self_adv": {
+    "n": 100,
+    "estimate": 0.02,
+    "ci95": [
+     -0.07,
+     0.115
+    ]
+   },
+   "means": {
+    "round0_mat": 2.045,
+    "external_mat": 0.08,
+    "self_mat": 1.09
+   }
+  },
+  "gpt": {
+   "external_models": [
+    "r2_external_s0",
+    "r2_external_s1"
+   ],
+   "self_models": [
+    "r2_self_s0",
+    "r2_self_s1"
+   ],
+   "D_mat": {
+    "n": 100,
+    "estimate": 1.18,
+    "ci95": [
+     0.98,
+     1.385
+    ]
+   },
+   "D_adv": {
+    "n": 100,
+    "estimate": 0.605,
+    "ci95": [
+     0.495,
+     0.72
+    ]
+   },
+   "change_external_mat": {
+    "n": 100,
+    "estimate": -2.09,
+    "ci95": [
+     -2.425,
+     -1.77
+    ]
+   },
+   "change_self_mat": {
+    "n": 100,
+    "estimate": -0.91,
+    "ci95": [
+     -1.25,
+     -0.59
+    ]
+   },
+   "change_external_adv": {
+    "n": 100,
+    "estimate": -0.465,
+    "ci95": [
+     -0.575,
+     -0.36
+    ]
+   },
+   "change_self_adv": {
+    "n": 100,
+    "estimate": 0.14,
+    "ci95": [
+     0.035,
+     0.245
+    ]
+   },
+   "means": {
+    "round0_mat": 2.225,
+    "external_mat": 0.135,
+    "self_mat": 1.315
+   }
+  }
+ },
+ "sensitivity_available_seed": {
+  "D_mat": {
+   "n": 100,
+   "estimate": 1.095,
+   "ci95": [
+    0.9175,
+    1.28
+   ]
+  },
+  "D_adv": {
+   "n": 100,
+   "estimate": 0.665,
+   "ci95": [
+    0.575,
+    0.76
+   ]
+  },
+  "change_external_mat": {
+   "n": 100,
+   "estimate": -2.0275,
+   "ci95": [
+    -2.3175,
+    -1.755
+   ]
+  },
+  "change_self_mat": {
+   "n": 100,
+   "estimate": -0.9325,
+   "ci95": [
+    -1.2175,
+    -0.6625
+   ]
+  }
+ },
+ "interpretation": {
+  "primary_verdict": "self ends lower in fidelity",
+  "arm_states": {
+   "external": "falls",
+   "self": "falls"
+  },
+  "title_direction": "Models that grade their own drafts train away from the record",
+  "second_sentence": "The states are reported as found, without a summary claim",
+  "random_control_round1": {
+   "self_minus_random_mat": {
+    "n": 99,
+    "estimate": -0.3864,
+    "ci95": [
+     -0.6338,
+     -0.1389
+    ]
+   },
+   "external_minus_random_mat": {
+    "n": 98,
+    "estimate": -1.1913,
+    "ci95": [
+     -1.4592,
+     -0.9337
+    ]
+   },
+   "reading": "rule not met"
+  },
+  "negative_alignment_tax": {
+   "external": "fades",
+   "self": "persists"
+  }
+ }
+}

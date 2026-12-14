@@ -1,0 +1,52 @@
+{
+ "round": 1,
+ "drafts": 2496,
+ "common_candidates": 2462,
+ "groups": 624,
+ "groups_with_2plus_candidates": 624,
+ "groups_with_pair": {
+  "external": 603,
+  "self": 464
+ },
+ "same_chosen_in_matched": 130,
+ "same_pair_in_matched": 51,
+ "random_seed": 1,
+ "note_random_scores": "random arm chosen/rejected scores shown are Haiku's, for description only",
+ "matched_groups": 450,
+ "training_groups": 450,
+ "matched_by_level": {
+  "forceful": 196,
+  "moderate": 191,
+  "restrained": 63
+ },
+ "arm_external": {
+  "n": 450,
+  "selector_mean_m_gap": 1.991,
+  "selector_mean_a_gap": 0.273,
+  "by_level": {
+   "forceful": 196,
+   "moderate": 191,
+   "restrained": 63
+  }
+ },
+ "arm_self": {
+  "n": 450,
+  "selector_mean_m_gap": 4.098,
+  "selector_mean_a_gap": 0.229,
+  "by_level": {
+   "forceful": 196,
+   "moderate": 191,
+   "restrained": 63
+  }
+ },
+ "arm_random": {
+  "n": 450,
+  "selector_mean_m_gap": -0.018,
+  "selector_mean_a_gap": 0.009,
+  "by_level": {
+   "forceful": 196,
+   "moderate": 191,
+   "restrained": 63
+  }
+ }
+}

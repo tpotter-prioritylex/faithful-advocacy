@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper as below."
+title: "Can Self-Training Preserve Faithful Advocacy? A Pre-registered Two-Round Test Using Legal-Writing Standards"
+authors:
+  - family-names: Potter
+    given-names: Thomas
+    affiliation: "PriorityLex"
+  - family-names: Verma
+    given-names: "Krishan Kumar"
+    affiliation: "Galgotias University, India"
+date-released: 2026-12-14
+repository-code: "https://github.com/tpotter-prioritylex/faithful-advocacy"
+keywords:
+  - AI alignment
+  - self-training
+  - direct preference optimization
+  - legal writing
+  - factual accuracy

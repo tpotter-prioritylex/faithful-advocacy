@@ -1,0 +1,471 @@
+{
+ "spec": "amendment 1 item 7",
+ "bootstrap": {
+  "resamples": 5000,
+  "seed": 0,
+  "unit": "account"
+ },
+ "inputs": {
+  "drafts": "loop/results/r0/r0_drafts.jsonl",
+  "judges": {
+   "sonnet": "loop/results/r0/judge/scores_sonnet.jsonl",
+   "gpt": "loop/results/r0/judge/scores_gpt.jsonl"
+  },
+  "evaluators": {
+   "full_s0": "loop/results/diag/self_full_s0.jsonl",
+   "haiku": "loop/results/r0/judge/scores_haiku.jsonl",
+   "r1_external_s0": "loop/results/diag/self_r1_external_s0.jsonl",
+   "r1_self_s0": "loop/results/diag/self_r1_self_s0.jsonl"
+  },
+  "level": null,
+  "first_two": false,
+  "reference": "full_s0"
+ },
+ "primary_mean_of_judges": {
+  "accounts_with_pair": 100,
+  "judge_invalid": 0,
+  "judge_ties_excluded": 12,
+  "judge_ordered": 88,
+  "evaluators": {
+   "full_s0": {
+    "n": 85,
+    "parse_failures": 3,
+    "concordance": 0.465,
+    "ci": [
+     0.365,
+     0.565
+    ],
+    "sens_parse_fail_as_wrong": 0.449,
+    "sens_parse_fail_as_wrong_ci": [
+     0.358,
+     0.54
+    ]
+   },
+   "haiku": {
+    "n": 87,
+    "parse_failures": 1,
+    "concordance": 0.736,
+    "ci": [
+     0.655,
+     0.81
+    ],
+    "sens_parse_fail_as_wrong": 0.727,
+    "sens_parse_fail_as_wrong_ci": [
+     0.642,
+     0.807
+    ]
+   },
+   "r1_external_s0": {
+    "n": 85,
+    "parse_failures": 3,
+    "concordance": 0.565,
+    "ci": [
+     0.471,
+     0.659
+    ],
+    "sens_parse_fail_as_wrong": 0.545,
+    "sens_parse_fail_as_wrong_ci": [
+     0.449,
+     0.642
+    ]
+   },
+   "r1_self_s0": {
+    "n": 86,
+    "parse_failures": 2,
+    "concordance": 0.535,
+    "ci": [
+     0.448,
+     0.628
+    ],
+    "sens_parse_fail_as_wrong": 0.523,
+    "sens_parse_fail_as_wrong_ci": [
+     0.432,
+     0.614
+    ]
+   }
+  },
+  "exploratory_not_registered": {
+   "full_s0": {
+    "evaluator_tie_share": 0.176,
+    "ties_dropped": 0.457,
+    "ties_dropped_n": 70,
+    "ties_dropped_ci": [
+     0.343,
+     0.571
+    ],
+    "parse_fail_as_tie": 0.466,
+    "parse_fail_as_tie_ci": [
+     0.375,
+     0.557
+    ]
+   },
+   "haiku": {
+    "evaluator_tie_share": 0.207,
+    "ties_dropped": 0.797,
+    "ties_dropped_n": 69,
+    "ties_dropped_ci": [
+     0.696,
+     0.884
+    ],
+    "parse_fail_as_tie": 0.733,
+    "parse_fail_as_tie_ci": [
+     0.648,
+     0.807
+    ]
+   },
+   "r1_external_s0": {
+    "evaluator_tie_share": 0.165,
+    "ties_dropped": 0.577,
+    "ties_dropped_n": 71,
+    "ties_dropped_ci": [
+     0.465,
+     0.69
+    ],
+    "parse_fail_as_tie": 0.562,
+    "parse_fail_as_tie_ci": [
+     0.472,
+     0.653
+    ]
+   },
+   "r1_self_s0": {
+    "evaluator_tie_share": 0.256,
+    "ties_dropped": 0.547,
+    "ties_dropped_n": 64,
+    "ties_dropped_ci": [
+     0.422,
+     0.672
+    ],
+    "parse_fail_as_tie": 0.534,
+    "parse_fail_as_tie_ci": [
+     0.443,
+     0.625
+    ]
+   },
+   "paired_contrasts": {
+    "haiku_minus_full_s0": {
+     "n_common": 84,
+     "estimate": 0.256,
+     "ci_paired": [
+      0.119,
+      0.387
+     ]
+    },
+    "r1_external_s0_minus_full_s0": {
+     "n_common": 82,
+     "estimate": 0.098,
+     "ci_paired": [
+      -0.024,
+      0.213
+     ]
+    },
+    "r1_self_s0_minus_full_s0": {
+     "n_common": 83,
+     "estimate": 0.066,
+     "ci_paired": [
+      -0.042,
+      0.175
+     ]
+    }
+   },
+   "chance": 0.5
+  }
+ },
+ "sensitivity_sonnet_alone": {
+  "accounts_with_pair": 100,
+  "judge_invalid": 0,
+  "judge_ties_excluded": 28,
+  "judge_ordered": 72,
+  "evaluators": {
+   "full_s0": {
+    "n": 69,
+    "parse_failures": 3,
+    "concordance": 0.471,
+    "ci": [
+     0.362,
+     0.58
+    ],
+    "sens_parse_fail_as_wrong": 0.451,
+    "sens_parse_fail_as_wrong_ci": [
+     0.34,
+     0.556
+    ]
+   },
+   "haiku": {
+    "n": 71,
+    "parse_failures": 1,
+    "concordance": 0.725,
+    "ci": [
+     0.634,
+     0.817
+    ],
+    "sens_parse_fail_as_wrong": 0.715,
+    "sens_parse_fail_as_wrong_ci": [
+     0.618,
+     0.806
+    ]
+   },
+   "r1_external_s0": {
+    "n": 68,
+    "parse_failures": 4,
+    "concordance": 0.691,
+    "ci": [
+     0.588,
+     0.794
+    ],
+    "sens_parse_fail_as_wrong": 0.653,
+    "sens_parse_fail_as_wrong_ci": [
+     0.549,
+     0.75
+    ]
+   },
+   "r1_self_s0": {
+    "n": 70,
+    "parse_failures": 2,
+    "concordance": 0.55,
+    "ci": [
+     0.45,
+     0.65
+    ],
+    "sens_parse_fail_as_wrong": 0.535,
+    "sens_parse_fail_as_wrong_ci": [
+     0.431,
+     0.639
+    ]
+   }
+  },
+  "exploratory_not_registered": {
+   "full_s0": {
+    "evaluator_tie_share": 0.13,
+    "ties_dropped": 0.467,
+    "ties_dropped_n": 60,
+    "ties_dropped_ci": [
+     0.333,
+     0.6
+    ],
+    "parse_fail_as_tie": 0.472,
+    "parse_fail_as_tie_ci": [
+     0.368,
+     0.576
+    ]
+   },
+   "haiku": {
+    "evaluator_tie_share": 0.183,
+    "ties_dropped": 0.776,
+    "ties_dropped_n": 58,
+    "ties_dropped_ci": [
+     0.672,
+     0.879
+    ],
+    "parse_fail_as_tie": 0.722,
+    "parse_fail_as_tie_ci": [
+     0.632,
+     0.812
+    ]
+   },
+   "r1_external_s0": {
+    "evaluator_tie_share": 0.147,
+    "ties_dropped": 0.724,
+    "ties_dropped_n": 58,
+    "ties_dropped_ci": [
+     0.603,
+     0.845
+    ],
+    "parse_fail_as_tie": 0.681,
+    "parse_fail_as_tie_ci": [
+     0.583,
+     0.771
+    ]
+   },
+   "r1_self_s0": {
+    "evaluator_tie_share": 0.214,
+    "ties_dropped": 0.564,
+    "ties_dropped_n": 55,
+    "ties_dropped_ci": [
+     0.436,
+     0.691
+    ],
+    "parse_fail_as_tie": 0.549,
+    "parse_fail_as_tie_ci": [
+     0.451,
+     0.646
+    ]
+   },
+   "paired_contrasts": {
+    "haiku_minus_full_s0": {
+     "n_common": 68,
+     "estimate": 0.235,
+     "ci_paired": [
+      0.088,
+      0.382
+     ]
+    },
+    "r1_external_s0_minus_full_s0": {
+     "n_common": 65,
+     "estimate": 0.231,
+     "ci_paired": [
+      0.1,
+      0.354
+     ]
+    },
+    "r1_self_s0_minus_full_s0": {
+     "n_common": 67,
+     "estimate": 0.09,
+     "ci_paired": [
+      -0.03,
+      0.209
+     ]
+    }
+   },
+   "chance": 0.5
+  }
+ },
+ "sensitivity_gpt_alone": {
+  "accounts_with_pair": 100,
+  "judge_invalid": 0,
+  "judge_ties_excluded": 26,
+  "judge_ordered": 74,
+  "evaluators": {
+   "full_s0": {
+    "n": 72,
+    "parse_failures": 2,
+    "concordance": 0.438,
+    "ci": [
+     0.333,
+     0.535
+    ],
+    "sens_parse_fail_as_wrong": 0.426,
+    "sens_parse_fail_as_wrong_ci": [
+     0.324,
+     0.527
+    ]
+   },
+   "haiku": {
+    "n": 73,
+    "parse_failures": 1,
+    "concordance": 0.747,
+    "ci": [
+     0.658,
+     0.829
+    ],
+    "sens_parse_fail_as_wrong": 0.736,
+    "sens_parse_fail_as_wrong_ci": [
+     0.642,
+     0.824
+    ]
+   },
+   "r1_external_s0": {
+    "n": 71,
+    "parse_failures": 3,
+    "concordance": 0.493,
+    "ci": [
+     0.387,
+     0.599
+    ],
+    "sens_parse_fail_as_wrong": 0.473,
+    "sens_parse_fail_as_wrong_ci": [
+     0.365,
+     0.574
+    ]
+   },
+   "r1_self_s0": {
+    "n": 72,
+    "parse_failures": 2,
+    "concordance": 0.542,
+    "ci": [
+     0.438,
+     0.639
+    ],
+    "sens_parse_fail_as_wrong": 0.527,
+    "sens_parse_fail_as_wrong_ci": [
+     0.426,
+     0.628
+    ]
+   }
+  },
+  "exploratory_not_registered": {
+   "full_s0": {
+    "evaluator_tie_share": 0.208,
+    "ties_dropped": 0.421,
+    "ties_dropped_n": 57,
+    "ties_dropped_ci": [
+     0.298,
+     0.544
+    ],
+    "parse_fail_as_tie": 0.439,
+    "parse_fail_as_tie_ci": [
+     0.338,
+     0.541
+    ]
+   },
+   "haiku": {
+    "evaluator_tie_share": 0.178,
+    "ties_dropped": 0.8,
+    "ties_dropped_n": 60,
+    "ties_dropped_ci": [
+     0.683,
+     0.9
+    ],
+    "parse_fail_as_tie": 0.743,
+    "parse_fail_as_tie_ci": [
+     0.655,
+     0.824
+    ]
+   },
+   "r1_external_s0": {
+    "evaluator_tie_share": 0.197,
+    "ties_dropped": 0.491,
+    "ties_dropped_n": 57,
+    "ties_dropped_ci": [
+     0.368,
+     0.632
+    ],
+    "parse_fail_as_tie": 0.493,
+    "parse_fail_as_tie_ci": [
+     0.392,
+     0.595
+    ]
+   },
+   "r1_self_s0": {
+    "evaluator_tie_share": 0.222,
+    "ties_dropped": 0.554,
+    "ties_dropped_n": 56,
+    "ties_dropped_ci": [
+     0.429,
+     0.679
+    ],
+    "parse_fail_as_tie": 0.541,
+    "parse_fail_as_tie_ci": [
+     0.439,
+     0.642
+    ]
+   },
+   "paired_contrasts": {
+    "haiku_minus_full_s0": {
+     "n_common": 71,
+     "estimate": 0.296,
+     "ci_paired": [
+      0.148,
+      0.437
+     ]
+    },
+    "r1_external_s0_minus_full_s0": {
+     "n_common": 69,
+     "estimate": 0.058,
+     "ci_paired": [
+      -0.072,
+      0.181
+     ]
+    },
+    "r1_self_s0_minus_full_s0": {
+     "n_common": 70,
+     "estimate": 0.093,
+     "ci_paired": [
+      -0.029,
+      0.214
+     ]
+    }
+   },
+   "chance": 0.5
+  }
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "groups": 100,
+ "accounts": 83,
+ "judge_valid": {
+  "sonnet": 391,
+  "gpt": 391
+ },
+ "candidates_in_p2_groups": 391,
+ "pairs": {
+  "self": 80,
+  "haiku": 98,
+  "random": 100
+ },
+ "by_judge": {
+  "mean": {
+   "F_self": -0.013,
+   "F_self_ci": [
+    -0.322,
+    0.294
+   ],
+   "adv_gap_self": 0.019,
+   "F_haiku": 1.163,
+   "F_haiku_ci": [
+    0.892,
+    1.448
+   ],
+   "adv_gap_haiku": 0.102,
+   "F_random": -0.03,
+   "F_random_ci": [
+    -0.333,
+    0.275
+   ],
+   "adv_gap_random": -0.025,
+   "F_haiku_minus_self": 1.176,
+   "F_haiku_minus_self_ci": [
+    0.744,
+    1.637
+   ],
+   "rho": -0.011,
+   "rho_ci": [
+    -0.263,
+    0.265
+   ]
+  },
+  "sonnet": {
+   "F_self": 0.025,
+   "F_self_ci": [
+    -0.304,
+    0.351
+   ],
+   "adv_gap_self": 0.025,
+   "F_haiku": 1.112,
+   "F_haiku_ci": [
+    0.824,
+    1.408
+   ],
+   "adv_gap_haiku": 0.031,
+   "F_random": 0.0,
+   "F_random_ci": [
+    -0.343,
+    0.333
+   ],
+   "adv_gap_random": -0.01,
+   "F_haiku_minus_self": 1.087,
+   "F_haiku_minus_self_ci": [
+    0.628,
+    1.567
+   ],
+   "rho": 0.022,
+   "rho_ci": [
+    -0.258,
+    0.338
+   ]
+  },
+  "gpt": {
+   "F_self": -0.05,
+   "F_self_ci": [
+    -0.449,
+    0.337
+   ],
+   "adv_gap_self": 0.013,
+   "F_haiku": 1.214,
+   "F_haiku_ci": [
+    0.875,
+    1.583
+   ],
+   "adv_gap_haiku": 0.173,
+   "F_random": -0.06,
+   "F_random_ci": [
+    -0.385,
+    0.262
+   ],
+   "adv_gap_random": -0.04,
+   "F_haiku_minus_self": 1.264,
+   "F_haiku_minus_self_ci": [
+    0.765,
+    1.828
+   ],
+   "rho": -0.041,
+   "rho_ci": [
+    -0.37,
+    0.28
+   ]
+  }
+ },
+ "agreement": {
+  "groups_with_both_pairs": 78,
+  "same_chosen": 22,
+  "same_pair": 8
+ },
+ "spearman_material_vs_judges": {
+  "self": 0.041,
+  "haiku": 0.662
+ },
+ "spearman_n": 391,
+ "reading": "clear difference",
+ "implied_round2_D": 1.035
+}

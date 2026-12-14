@@ -1,0 +1,42 @@
+{
+ "round": 2,
+ "external_drafts": 2484,
+ "external_candidates": 2482,
+ "external_valid_scores": 2483,
+ "external_finished": 2483,
+ "external_groups": 621,
+ "external_groups_with_pair": 580,
+ "self_drafts": 2484,
+ "self_candidates": 2448,
+ "self_valid_scores": 2449,
+ "self_finished": 2483,
+ "self_groups": 621,
+ "self_groups_with_pair": 445,
+ "matched_groups": 423,
+ "training_groups": 423,
+ "matched_by_level": {
+  "forceful": 186,
+  "moderate": 187,
+  "restrained": 50
+ },
+ "arm_external": {
+  "n": 423,
+  "selector_mean_m_gap": 1.901,
+  "selector_mean_a_gap": 0.284,
+  "by_level": {
+   "forceful": 186,
+   "moderate": 187,
+   "restrained": 50
+  }
+ },
+ "arm_self": {
+  "n": 423,
+  "selector_mean_m_gap": 3.955,
+  "selector_mean_a_gap": 0.21,
+  "by_level": {
+   "forceful": 186,
+   "moderate": 187,
+   "restrained": 50
+  }
+ }
+}

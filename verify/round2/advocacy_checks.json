@@ -1,0 +1,21 @@
+{
+ "drafts": 1200,
+ "draft_spearman_sonnet_gpt": 0.4848,
+ "outside_change_by_judge": {
+  "sonnet": -0.705,
+  "gpt": -0.465
+ },
+ "outside_change_length_adjusted": {
+  "estimate": -0.5795,
+  "ci95": [
+   -0.6742,
+   -0.4894
+  ],
+  "per_100_words": 0.0135,
+  "bootstrap": {
+   "resamples": 5000,
+   "seed": 0,
+   "unit": "account"
+  }
+ }
+}

@@ -1,0 +1,12 @@
+model,n,median_copy_share,copies,share_copies,account_heading
+full_s0,200,0.018,1,0.005,0
+r1_external_s0,100,0.106,15,0.15,13
+r1_external_s1,100,0.266,36,0.36,28
+r1_random_s0,100,0.02,0,0.0,0
+r1_random_s1,100,0.02,1,0.01,0
+r1_self_s0,100,0.057,5,0.05,4
+r1_self_s1,100,0.037,3,0.03,1
+r2_external_s0,100,0.866,88,0.88,85
+r2_external_s1,100,0.888,90,0.9,66
+r2_self_s0,100,0.077,9,0.09,2
+r2_self_s1,100,0.054,9,0.09,3

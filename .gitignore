@@ -1,0 +1,10 @@
+.env
+*.key
+*secret*
+adapters/
+*.safetensors
+__pycache__/
+out/
+code/prompts.json
+audit/KEY_DO_NOT_OPEN.json
+audit/packet.md

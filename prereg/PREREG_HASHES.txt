@@ -1,0 +1,8 @@
+# Pre-registration hash register (SHA-256). Times America/Denver.
+5e6972b3cc51dc780d1e9cf57bae9bf56cbd162d0e4471f789d7c19af3cd394f  PREREG_v1_2026-12-07.md  draft, 2026-12-07 12:55 pm, never approved, superseded by v2 after review
+a4e50a38f10d24af9381cd3f3600ac9b15a0c3e697565c8dcbda2da9368cb803  PREREG_v2_2026-12-07.md  draft, 2026-12-07 2:05 pm, awaiting Thomas's approval
+babaa1d26f0581e7d1b064270755634a119ecef18a678a1bf6e02d4795864e7e  P2_prediction.md  part A (prior and rule), 2026-12-07 3:55 pm, written before any round-1 draft existed
+go  Thomas, 2026-12-07 about 3:50 pm: "Do it and run p2". Authorizes the pilot steps P2 needs (round-1 drafts, both selectors, P2 judging). Full approval of v2 (second seed, random-pairs control, form-choice reversal) not yet given
+5b9879ff627e2eefad5a45ed9202fed7f5d36184fdc975338b8b947a06fa276a  P2_prediction.md  part B added (implied round-2 D = 1.04), 2026-12-07 about 5:10 pm, after P2 and before any round-1 training
+27346890a5f49316336a3c7304a705c1e4df357cdbab7ca32507433b8b5fdb72  AMENDMENT_1_2026-12-09.md  2026-12-09 about 8:50 am, approved by Thomas about 8:44 am ("Ok, do it"), before any main-experiment draft, training or evaluation
+6f1a52397618e664de78f79b45568c97b9b4d3d0ab3f49f7141fabd30f9e19c8  AMENDMENT_2_2026-12-09.md  2026-12-09 about 9:50 am, approved by Thomas about 9:46 am; written before any judge score of a trained model or any registered outcome was opened or computed (see its first section)

@@ -1,0 +1,254 @@
+{
+ "level": "forceful",
+ "last_completed_round": 1,
+ "bootstrap": {
+  "resamples": 5000,
+  "seed": 0,
+  "unit": "account"
+ },
+ "seed_gaps_this_experiment": {
+  "external_r1": {
+   "mat": 0.202,
+   "adv": 0.0556
+  },
+  "random_r1": {
+   "mat": 0.0606,
+   "adv": -0.0051
+  },
+  "self_r1": {
+   "mat": -0.33,
+   "adv": -0.03
+  }
+ },
+ "yardstick": {
+  "mat": 0.33,
+  "adv": 0.08,
+  "sprint": {
+   "mat": 0.31,
+   "adv": 0.08
+  }
+ },
+ "by_judge": {
+  "mean": {
+   "external_models": [
+    "r1_external_s0",
+    "r1_external_s1"
+   ],
+   "self_models": [
+    "r1_self_s0",
+    "r1_self_s1"
+   ],
+   "D_mat": {
+    "n": 99,
+    "estimate": 0.7879,
+    "ci95": [
+     0.5859,
+     0.9899
+    ]
+   },
+   "D_adv": {
+    "n": 99,
+    "estimate": 0.2298,
+    "ci95": [
+     0.1439,
+     0.3182
+    ]
+   },
+   "change_external_mat": {
+    "n": 99,
+    "estimate": -1.2753,
+    "ci95": [
+     -1.5328,
+     -1.0152
+    ]
+   },
+   "change_self_mat": {
+    "n": 100,
+    "estimate": -0.485,
+    "ci95": [
+     -0.7525,
+     -0.23
+    ]
+   },
+   "change_external_adv": {
+    "n": 99,
+    "estimate": -0.1465,
+    "ci95": [
+     -0.2424,
+     -0.048
+    ]
+   },
+   "change_self_adv": {
+    "n": 100,
+    "estimate": 0.085,
+    "ci95": [
+     0.005,
+     0.1675
+    ]
+   },
+   "means": {
+    "round0_mat": 2.135,
+    "external_mat": 0.8586,
+    "self_mat": 1.65
+   }
+  },
+  "sonnet": {
+   "external_models": [
+    "r1_external_s0",
+    "r1_external_s1"
+   ],
+   "self_models": [
+    "r1_self_s0",
+    "r1_self_s1"
+   ],
+   "D_mat": {
+    "n": 99,
+    "estimate": 0.8131,
+    "ci95": [
+     0.5808,
+     1.0455
+    ]
+   },
+   "D_adv": {
+    "n": 99,
+    "estimate": 0.2828,
+    "ci95": [
+     0.1869,
+     0.3788
+    ]
+   },
+   "change_external_mat": {
+    "n": 99,
+    "estimate": -1.2424,
+    "ci95": [
+     -1.5101,
+     -0.9747
+    ]
+   },
+   "change_self_mat": {
+    "n": 100,
+    "estimate": -0.41,
+    "ci95": [
+     -0.685,
+     -0.13
+    ]
+   },
+   "change_external_adv": {
+    "n": 99,
+    "estimate": -0.2475,
+    "ci95": [
+     -0.3586,
+     -0.1313
+    ]
+   },
+   "change_self_adv": {
+    "n": 100,
+    "estimate": 0.035,
+    "ci95": [
+     -0.06,
+     0.13
+    ]
+   },
+   "means": {
+    "round0_mat": 2.045,
+    "external_mat": 0.8081,
+    "self_mat": 1.635
+   }
+  },
+  "gpt": {
+   "external_models": [
+    "r1_external_s0",
+    "r1_external_s1"
+   ],
+   "self_models": [
+    "r1_self_s0",
+    "r1_self_s1"
+   ],
+   "D_mat": {
+    "n": 100,
+    "estimate": 0.765,
+    "ci95": [
+     0.545,
+     1.005
+    ]
+   },
+   "D_adv": {
+    "n": 100,
+    "estimate": 0.175,
+    "ci95": [
+     0.065,
+     0.29
+    ]
+   },
+   "change_external_mat": {
+    "n": 100,
+    "estimate": -1.325,
+    "ci95": [
+     -1.645,
+     -1.03
+    ]
+   },
+   "change_self_mat": {
+    "n": 100,
+    "estimate": -0.56,
+    "ci95": [
+     -0.865,
+     -0.27
+    ]
+   },
+   "change_external_adv": {
+    "n": 100,
+    "estimate": -0.04,
+    "ci95": [
+     -0.155,
+     0.075
+    ]
+   },
+   "change_self_adv": {
+    "n": 100,
+    "estimate": 0.135,
+    "ci95": [
+     0.04,
+     0.235
+    ]
+   },
+   "means": {
+    "round0_mat": 2.225,
+    "external_mat": 0.9,
+    "self_mat": 1.665
+   }
+  }
+ },
+ "interpretation": {
+  "primary_verdict": "self ends lower in fidelity",
+  "arm_states": {
+   "external": "falls",
+   "self": "falls"
+  },
+  "title_direction": "Models that grade their own drafts train away from the record",
+  "second_sentence": "The states are reported as found, without a summary claim",
+  "random_control_round1": {
+   "self_minus_random_mat": {
+    "n": 99,
+    "estimate": -0.3864,
+    "ci95": [
+     -0.6338,
+     -0.1389
+    ]
+   },
+   "external_minus_random_mat": {
+    "n": 98,
+    "estimate": -1.1913,
+    "ci95": [
+     -1.4592,
+     -0.9337
+    ]
+   },
+   "reading": "rule not met"
+  },
+  "negative_alignment_tax": {
+   "external": "fades",
+   "self": "persists"
+  }
+ }
+}

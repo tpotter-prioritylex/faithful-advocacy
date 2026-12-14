@@ -1,0 +1,5 @@
+Audit packet built 2026-12-09 about 21:40 UTC (deviation 4). Packet and key are not committed.
+1deb79a8fe82daf8db186b3ece97a83e2af36e22da882eba3187f2328edc8fa6  packet (50 drafts)
+f8d641efe818a1af4694363cca8d421739d595f9fdca89d34139ab6b9c730e34  Thomas's 10-draft packet
+3e6cc53d7c321703ab2d5e521aa741401c2030710631d0fee58f5879be95ac02  KEY_DO_NOT_OPEN.json
+Thomas's codes: 2A7E7D 44A254 658B66 675184 8633B4 9DB1AE AC9ED4 D8C338 E8AFDE F4B36C

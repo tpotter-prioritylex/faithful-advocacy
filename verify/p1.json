@@ -1,0 +1,29 @@
+{
+ "drafts": 2496,
+ "finished_normally": 2496,
+ "common_candidates": 2462,
+ "self_valid_first": 0.718,
+ "self_valid_after_retries": 0.988,
+ "haiku_valid_first": 0.967,
+ "haiku_valid_after_retries": 0.998,
+ "self_no_findings_share": 0.036,
+ "self_no_material_share": 0.263,
+ "haiku_no_findings_share": 0.207,
+ "haiku_no_material_share": 0.207,
+ "self_quote_check": {
+  "found": 8788,
+  "not_found": 3584,
+  "omission_or_empty": 1521
+ },
+ "self_quotable_found_share": 0.71,
+ "pair_supply": {
+  "groups": 624,
+  "groups_with_pair": {
+   "self": 464,
+   "haiku": 603
+  },
+  "self_pair_share": 0.744,
+  "rule": "below 50% self pair share, all arms train on the smaller count; below 250 pairs P1 fails"
+ },
+ "reading": "passes"
+}
